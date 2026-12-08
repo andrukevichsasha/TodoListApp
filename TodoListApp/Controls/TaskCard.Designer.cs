@@ -58,8 +58,10 @@
             // lblDescription
             // 
             lblDescription.AutoSize = true;
-            lblDescription.BackColor = Color.Gray;
-            lblDescription.Location = new Point(107, 32);
+            lblDescription.BackColor = Color.White;
+            lblDescription.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 204);
+            lblDescription.ForeColor = SystemColors.GrayText;
+            lblDescription.Location = new Point(79, 31);
             lblDescription.Name = "lblDescription";
             lblDescription.Size = new Size(59, 25);
             lblDescription.TabIndex = 2;
@@ -68,9 +70,10 @@
             // lblDueDate
             // 
             lblDueDate.AutoSize = true;
-            lblDueDate.BackColor = Color.MidnightBlue;
+            lblDueDate.BackColor = Color.White;
             lblDueDate.Font = new Font("Segoe UI", 8.5F);
-            lblDueDate.Location = new Point(184, 60);
+            lblDueDate.ForeColor = Color.MidnightBlue;
+            lblDueDate.Location = new Point(144, 57);
             lblDueDate.Name = "lblDueDate";
             lblDueDate.Size = new Size(55, 23);
             lblDueDate.TabIndex = 3;
@@ -78,7 +81,7 @@
             // 
             // btnEdit
             // 
-            btnEdit.Location = new Point(263, 8);
+            btnEdit.Location = new Point(419, 3);
             btnEdit.Name = "btnEdit";
             btnEdit.Size = new Size(112, 34);
             btnEdit.TabIndex = 4;
@@ -87,7 +90,7 @@
             // 
             // btnDelete
             // 
-            btnDelete.Location = new Point(408, 8);
+            btnDelete.Location = new Point(571, 3);
             btnDelete.Name = "btnDelete";
             btnDelete.Size = new Size(112, 34);
             btnDelete.TabIndex = 5;
@@ -107,7 +110,7 @@
             Controls.Add(lblTitle);
             Controls.Add(chkCompleted);
             Name = "TaskCard";
-            Size = new Size(558, 83);
+            Size = new Size(700, 83);
             ResumeLayout(false);
             PerformLayout();
         }

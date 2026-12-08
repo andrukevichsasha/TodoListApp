@@ -4,6 +4,9 @@
     <Compile Update="Controls\TaskCard.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Update="Forms\TaskEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="MainForm.cs">
       <SubType>Form</SubType>
     </Compile>
